@@ -1,9 +1,7 @@
 
 # Subject: Introducing the SKCatBoostSQLEncoder Module for Advanced Feature Engineering
 
-Hi Team,
-
-I'd like to introduce a new Python module, SKCatBoostSQLEncoder, designed to generate SQL queries for sophisticated categorical feature encoding. This module implements a CatBoost-style target encoding strategy directly within the database.
+SKCatBoostSQLEncoder is a Python module, SKCatBoostSQLEncoder, designed to generate SQL queries for sophisticated categorical feature encoding. This module implements a CatBoost-style target encoding strategy directly within the database.
 
 Here's a breakdown of its key features and benefits:
 
@@ -61,8 +59,3 @@ Computable on larger-than-memory datasets.
 Able to leverage the full history or records and labels from other domains available in the database, not just the training set.
 
 This module offers a powerful and flexible way to create robust and dynamic categorical features, leading to potentially more performant and stable models.
-
-Let me know if you have any questions or would like to discuss how we can integrate this into our projects.
-
-Best regards,  
-[Your Name]
