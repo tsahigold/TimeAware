@@ -1,7 +1,3 @@
-# todo:
-# - think of a flexible way to enable diverse and user-defined smoothing functions
-# - for efficiency: research a way for inductive calculation of the weighted averages, instead of repeated full calculations for each record
-
 import textwrap
 from typing import Dict, List, Optional, Any, Callable
 
